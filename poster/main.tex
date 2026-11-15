@@ -1,0 +1,122 @@
+\documentclass{article}
+\usepackage[paperwidth=61cm,paperheight=85cm,margin=0cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{cmbright}
+\usepackage{amsmath,amssymb,graphicx,tikz,ragged2e}
+\usepackage[hidelinks]{hyperref}
+\usepackage{qrcode}
+\usetikzlibrary{arrows.meta}
+\definecolor{WhartonBlue}{HTML}{011F5B}
+\definecolor{WhartonRed}{HTML}{990000}
+\definecolor{Ink}{HTML}{2D2C41}
+\definecolor{PaleBlue}{HTML}{EEF3F9}
+\definecolor{Rule}{HTML}{D7DFEA}
+\definecolor{DiagonalBlue}{HTML}{2563EB}
+\definecolor{RawOrange}{HTML}{D97706}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\bodyfont}{\fontsize{25}{31}\selectfont}
+\newcommand{\smallfont}{\fontsize{20}{25}\selectfont}
+\newcommand{\heading}[1]{{\color{WhartonBlue}\fontsize{32}{38}\selectfont\bfseries #1}}
+\newcommand{\subhead}[1]{{\color{WhartonBlue}\fontsize{25}{31}\selectfont\bfseries #1}}
+\newcommand{\block}[4]{\node[anchor=north west,inner sep=0pt,text width=#3cm] at (#1,-#2) {\RaggedRight\bodyfont\color{Ink}#4};}
+\newcommand{\fig}[4]{\node[anchor=north west,inner sep=0pt] at (#1,-#2) {\includegraphics[width=#3cm]{#4}};}
+\hypersetup{pdfauthor={Joseph H. Rudoler, Andrew M. Saxe, Konrad P. K\"ording},pdftitle={Weight-space gradient descent induces approximate activity descent, making learning rules testable}}
+\begin{document}\null
+\begin{tikzpicture}[remember picture,overlay,x=1cm,y=1cm]
+\begin{scope}[shift={(current page.north west)}]
+\fill[WhartonBlue] (0,0) rectangle (61,-0.5);
+% The first title line clears the logo; the second uses the full width below it.
+\block{2.5}{1.6}{35}{{\fontsize{52}{60}\selectfont\bfseries\color{WhartonBlue}Weight-space gradient descent induces}}
+\block{2.5}{4.3}{56}{{\fontsize{52}{60}\selectfont\bfseries\color{WhartonBlue}approximate activity descent, making learning rules testable}}
+\block{2.5}{6.8}{56}{\input{authors.tex}}
+\draw[WhartonBlue,line width=1.2pt] (2.5,-9.1) -- (58.5,-9.1);
+
+% Read motivation and derivation down the left; interpretation and test on the right.
+% Outlines only: retain white backgrounds throughout.
+\draw[Rule,line width=0.7pt,rounded corners=14pt] (1.9,-24.6) rectangle (29.6,-46);
+\draw[Rule,line width=0.7pt,rounded corners=14pt] (31.4,-10.7) rectangle (59.1,-30.35);
+\draw[Rule,line width=0.7pt,rounded corners=14pt] (31.4,-30.648) rectangle (59.1,-46);
+\draw[Rule,line width=0.7pt,rounded corners=14pt] (1.9,-48.1) rectangle (29.6,-80.5);
+\draw[Rule,line width=0.7pt,rounded corners=14pt] (31.4,-48.1) rectangle (59.1,-80.5);
+\block{2.5}{10.927}{26.5}{{\fontsize{22}{27}\selectfont
+\heading{Inferring learning rules from activity}\\[0.3cm]
+Understanding how synapses change during learning is a central goal of neuroscience. Gradient-based learning is a leading candidate framework [1].\\[0.3cm]
+Synaptic changes are difficult to measure at scale in behaving animals, whereas neural activity can be recorded across learning. This motivates testing learning rules through activity changes [2].\\[0.3cm]
+{\color{WhartonBlue}\bfseries If synaptic weights follow gradient descent, what should happen in activity space?}\\[0.3cm]
+{\fontsize{20}{25}\selectfont Here we derive a testable relationship between activity changes and loss gradients for networks trained with gradient descent.\par\vspace{0.2cm}\noindent\textbf{Related work:} Nayebi et al. [4] study ANN observables and train classifiers to predict learning rules. Portes et al. [5] similarly use activity changes to distinguish supervised learning with inaccurate feedback about neurons' effects on behavior from reinforcement learning based on reward and exploration.}
+}}
+\block{2.5}{25.2}{26.5}{\heading{From weight updates to activity}}
+\block{2.5}{26.9}{26.5}{{\fontsize{23}{29}\selectfont%
+\setlength{\abovedisplayskip}{0.1cm}%
+\setlength{\belowdisplayskip}{0.15cm}%
+\noindent Fix one input and a feedforward layer with no bypass paths. $i,k$ index neurons with activities $A_i$; $\alpha$ indexes upstream weights and biases $W_\alpha$.\\[0.3cm]
+For a small update, add each weight's local activity sensitivity times its change:
+\[\Delta A_i=\sum_\alpha\frac{\partial A_i}{\partial W_\alpha}\Delta W_\alpha
++O\!\left(\sum_\alpha(\Delta W_\alpha)^2\right).\]
+{\smallfont Evaluate derivatives before the update; keep ReLU gates fixed.}\\[0.25cm]
+Substitute the gradient-descent step:
+\[\Delta W_\alpha=-\eta\frac{\partial\mathcal L}{\partial W_\alpha},\qquad
+\Delta A_i\approx-\eta\sum_\alpha
+\frac{\partial A_i}{\partial W_\alpha}\frac{\partial\mathcal L}{\partial W_\alpha}.\]
+Then apply the chain rule through the layer's neurons:
+\[\frac{\partial\mathcal L}{\partial W_\alpha}
+=\sum_k\frac{\partial A_k}{\partial W_\alpha}\frac{\partial\mathcal L}{\partial A_k}.\]
+Grouping the activity sensitivities gives a layerwise kernel~[3].
+}}
+\draw[WhartonBlue,line width=1.1pt,rounded corners=12pt] (2.5,-41.5) rectangle (29,-45.582);
+\block{3.2}{41.9}{25.1}{{\color{WhartonBlue}\fontsize{25}{31}\selectfont
+\textbf{The kernel predicts activity changes}
+\[\Delta A_i\approx-\eta\sum_k\Phi_{ik}\frac{\partial\mathcal L}{\partial A_k},\qquad
+\Phi_{ik}=\sum_\alpha\frac{\partial A_i}{\partial W_\alpha}\frac{\partial A_k}{\partial W_\alpha}.\]
+}}
+\block{32}{11.327}{26.5}{\heading{When does each neuron descend?}
+\[\Delta A_i\approx\underbrace{-\eta\Phi_{ii}\frac{\partial\mathcal L}{\partial A_i}}_{\text{self-term}}\;\underbrace{-\eta\!\sum_{k\ne i}\Phi_{ik}\frac{\partial\mathcal L}{\partial A_k}}_{\text{interference}}.\]
+{\fontsize{22}{27}\selectfont The self-term points downhill. Shared weights mix in other neurons' gradients; opposing interference can reverse this direction.}}
+\fig{36.75}{17.8}{17.0}{figures/sparsity_kernel.pdf}
+\block{32}{29.0}{26.5}{{\fontsize{16}{20}\selectfont In these networks, fewer shared upstream connections reduce off-diagonal coupling. Stronger inputs to $A_1$ (thicker lines) increase its diagonal gain.}}
+
+\block{32}{31.379}{26.5}{{\fontsize{25}{31}\selectfont\bfseries\color{WhartonBlue}Testing for gradient descent in biological circuits}\\[0.45cm]
+{\fontsize{22}{27}\selectfont
+Choose a task with scalar behavior $b$ and loss $\mathcal L(b)$. Record activity and behavior across learning, comparing responses to the same input.\\[0.4cm]
+The task defines $\partial\mathcal L/\partial b$. Estimate $\partial b/\partial A_i$ using optogenetic perturbations~[2], or differentiate a decoder trained to predict behavior from activity:
+\[\frac{\partial\mathcal L}{\partial A_i}
+=\frac{\partial\mathcal L}{\partial b}\,\frac{\partial b}{\partial A_i}.\]
+Decoder sensitivities are model-based; interpreting them causally requires additional assumptions. Quantify alignment across neurons:
+\[r=\operatorname{corr}_i\!\left(\Delta A_i,-\frac{\partial\mathcal L}{\partial A_i}\right).\]
+{\bfseries Under the diagonal approximation, activity descent is necessary but not sufficient for weight descent.}}}
+
+\block{2.5}{47.3}{56}{{\fontsize{18}{23}\selectfont ReLU MLPs: 40 noisy $4\!\times\!4$ bar images, online SGD ($\eta=0.005$). Activities before/after each update use the same image.}}
+\draw[Rule,line width=0.8pt] (2.5,-46.7) -- (58.5,-46.7);
+\block{2.5}{48.5}{26.5}{\heading{Activity-gradient alignment in ANNs}}
+\block{32}{48.5}{26.5}{\subhead{Width and depth}}
+\block{32}{49.9}{26.5}{{\fontsize{17}{22}\selectfont
+\tikz[baseline=-0.5ex]{\draw[draw=DiagonalBlue,dashed,line width=1.2pt] (0,0)--(1,0);\fill[fill=DiagonalBlue] (0.43,-0.07) rectangle (0.57,0.07);}\enspace Diagonal-scaled negative gradient\qquad
+\tikz[baseline=-0.5ex]{\draw[draw=RawOrange,line width=1.2pt] (0,0)--(1,0);\fill[fill=RawOrange] (0.5,0) circle (0.07);}\enspace Unscaled negative gradient}}
+\block{2.5}{49.9}{26.5}{{\fontsize{16}{21}\selectfont
+\textcolor[HTML]{059669}{\textbf{Full:} $-\eta\sum_k\Phi_{ik}\,\partial\mathcal L/\partial A_k$}\quad
+\textcolor[HTML]{2563eb}{\textbf{Scaled:} $-\eta\Phi_{ii}\,\partial\mathcal L/\partial A_i$}\quad
+\textcolor[HTML]{D97706}{\textbf{Unscaled:} $-\partial\mathcal L/\partial A_i$}}}
+\fig{2.5}{50.9}{12.5}{figures/kernel_compact_8.pdf}
+\fig{15}{50.9}{14}{figures/alignment_overlay_8.pdf}
+\fig{2.5}{64.8}{12.5}{figures/kernel_compact_48.pdf}
+\fig{15}{64.8}{14}{figures/alignment_overlay_48.pdf}
+\block{2.5}{78.7}{26.5}{{\fontsize{16}{21}\selectfont Three hidden layers, step 3000; active hidden units and outputs. Separate kernel blocks (gray: not shown); color scales differ. Scatter vectors standardized separately; insets show Pearson $r$.}}
+\fig{32}{50.6}{26.5}{figures/architecture_compact.pdf}
+\block{32}{60.6}{26.5}{{\fontsize{17}{22}\selectfont Median alignment over training, averaged across 10 runs; shading: $\pm1$ SD across runs. Correlations pool active hidden neurons and outputs across layers.}}
+\block{32}{63.2}{26.5}{\subhead{Diagonality and gradient alignment}}
+\fig{32}{65.0}{26.5}{figures/diagonality_alignment.pdf}
+\block{32}{78.7}{26.5}{{\fontsize{17}{22}\selectfont Width 48, three hidden layers; one point per hidden layer and checkpoint; correlations within each layer. Layer 1 is diagonal by construction: neurons have separate incoming weights and fixed inputs.}}
+
+\draw[WhartonBlue,line width=1pt] (2.5,-81) -- (58.5,-81);
+\block{2.5}{81.5}{33.5}{{\fontsize{13}{16}\selectfont
+[1] Richards et al. (2019). A deep learning framework for neuroscience. \emph{Nat. Neurosci.} 22:1761--1770.\\{}
+[2] Richards \& K\"ording (2023). The study of plasticity has always been about gradients. \emph{J. Physiol.} 601:3141--3149.\\{}
+[3] Jacot et al. (2018). Neural tangent kernel: convergence and generalization in neural networks. NeurIPS.}}
+\block{37.5}{81.5}{21}{{\fontsize{13}{16}\selectfont
+[4] Nayebi et al. (2020). Identifying learning rules from neural network observables. NeurIPS.\\{}
+[5] Portes et al. (2022). Distinguishing learning rules with brain machine interfaces. NeurIPS.}}
+\block{45}{84}{13.5}{{\RaggedLeft\fontsize{14}{18}\selectfont\color{WhartonBlue}NeuReps 2026\enspace /\enspace Sydney}}
+\fig{38.5}{1.5}{20}{assets/wharton-statistics.pdf}
+\end{scope}\end{tikzpicture}
+\end{document}
