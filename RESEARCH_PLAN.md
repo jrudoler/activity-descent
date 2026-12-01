@@ -1,5 +1,41 @@
 # Learning rule inference research plan
 
+## Research goal
+
+Find out which hypotheses about gradient descent or its variants in the brain
+can be supported, distinguished, or ruled out from neural activity and behavior,
+and what measurements would make those conclusions credible.
+
+Treat each experiment below as a subgoal. For every proposed biological inference,
+name the observable prediction, a competing explanation, an intervention or
+out-of-sample measurement on which they disagree, and the size of a discrepancy
+the assay can detect. Keep measurement failures visible. A useful result can
+exclude a specific teaching signal, credit assignment rule, or strategy, even
+when several synaptic mechanisms remain compatible with the data.
+
+The [biological hypothesis notes](docs/BRAIN_HYPOTHESES.md) track tests against
+known learning rules, real recordings, and randomized behavioral data. The
+[optical credit study](docs/OPTICAL_CREDIT_RESULTS.md) measured whether a
+pretraining perturbation predicts which neurons change in a held-out mouse.
+The [transfer and recording-scale tests](docs/TRANSFER_GAIN_RESULTS.md) give
+an order for the leading experiment. First measure the retained response to
+two independently manipulated sources of the same displayed error on one
+cue with a fixed readout. Estimate its sign, magnitude, and persistence.
+Use those measurements to determine whether transfer between three cues can
+distinguish biased credit from a shared gradient response with cue-specific
+learning rates at the available recording budget.
+
+The [cerebellar pathway reanalysis](docs/PATHWAY_RESULTS.md) adds a separate
+test of where a retained change originates. Change pathway state independently
+during teaching and during a later probe. Two models that reproduce the measured
+motor cortical contrasts make different predictions for both crossed conditions.
+Assess this experiment at its measured single-trial scale.
+The [cerebellar spike measurements](docs/CEREBELLAR_HISTORY.md) show why recording
+the incoming teaching pathway again at the probe matters. Prior error can still
+be present in that input before the next movement.
+
+## Prior implementation plan
+
 Updated 2026-10-21. This is the implementation plan selected after the research
 handoff. Diagnostics and a small set of mechanism checks support the main work:
 designing an identification protocol and comparing learning rules. See

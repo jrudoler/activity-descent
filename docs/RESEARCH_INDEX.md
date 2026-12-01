@@ -3,7 +3,9 @@
 The main manuscript is the original handoff version. Nothing below has been
 approved for promotion into its title, abstract, body, bibliography, or figures.
 
-Start with [the concise results note](INFERENCE_RESULTS.md). Supporting notes:
+Start with the [biological questions, evidence and deciding experiments](BRAIN_HYPOTHESES.md).
+The [original network benchmark](INFERENCE_RESULTS.md) gives the controlled simulation results.
+Supporting notes include
 
 - [Observation model and PSD compatibility](learning_rule_identification.md).
 - [Learning-rule coverage and the global/local distinction](LEARNING_RULE_COVERAGE.md).
