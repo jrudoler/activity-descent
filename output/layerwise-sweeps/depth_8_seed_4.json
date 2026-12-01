@@ -1,0 +1,3192 @@
+{
+  "config": {
+    "width": 32,
+    "depth": 8,
+    "eta": 0.005,
+    "n_steps": 2000,
+    "diag_every": 40,
+    "full_jacobian": false,
+    "network_seed": 4004,
+    "data_seed": 5004,
+    "sampling_seed": 6004
+  },
+  "source_sha256": "588b29992a32a33a9f7706c7710a3bae91fc347c385ebdbac7546007e240b6ba",
+  "records": [
+    {
+      "step": 0,
+      "layer": 1,
+      "active_neurons": 18,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 0,
+      "layer": 2,
+      "active_neurons": 17,
+      "raw": 0.8835577691361296,
+      "scaled": 0.903389044201263
+    },
+    {
+      "step": 0,
+      "layer": 3,
+      "active_neurons": 15,
+      "raw": 0.8319600858106861,
+      "scaled": 0.8507643348557391
+    },
+    {
+      "step": 0,
+      "layer": 4,
+      "active_neurons": 21,
+      "raw": 0.7464454359455233,
+      "scaled": 0.790961536248362
+    },
+    {
+      "step": 0,
+      "layer": 5,
+      "active_neurons": 12,
+      "raw": 0.8628477806264455,
+      "scaled": 0.8767527480474052
+    },
+    {
+      "step": 0,
+      "layer": 6,
+      "active_neurons": 14,
+      "raw": 0.6107224820941397,
+      "scaled": 0.7309882502391358
+    },
+    {
+      "step": 0,
+      "layer": 7,
+      "active_neurons": 11,
+      "raw": 0.8850211618928229,
+      "scaled": 0.8321862896254435
+    },
+    {
+      "step": 0,
+      "layer": 8,
+      "active_neurons": 17,
+      "raw": 0.5802926763113598,
+      "scaled": 0.6480109276006983
+    },
+    {
+      "step": 40,
+      "layer": 1,
+      "active_neurons": 18,
+      "raw": 1.0,
+      "scaled": 0.9999999999999998
+    },
+    {
+      "step": 40,
+      "layer": 2,
+      "active_neurons": 20,
+      "raw": 0.9687437596533561,
+      "scaled": 0.9643765633532739
+    },
+    {
+      "step": 40,
+      "layer": 3,
+      "active_neurons": 16,
+      "raw": 0.8849093025847936,
+      "scaled": 0.8752253231709282
+    },
+    {
+      "step": 40,
+      "layer": 4,
+      "active_neurons": 19,
+      "raw": 0.6591902905054847,
+      "scaled": 0.6943104120515475
+    },
+    {
+      "step": 40,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.58241612363662,
+      "scaled": 0.731269767290005
+    },
+    {
+      "step": 40,
+      "layer": 6,
+      "active_neurons": 15,
+      "raw": 0.6160271114061073,
+      "scaled": 0.7201165617952526
+    },
+    {
+      "step": 40,
+      "layer": 7,
+      "active_neurons": 13,
+      "raw": 0.5129656126226942,
+      "scaled": 0.6129884164804236
+    },
+    {
+      "step": 40,
+      "layer": 8,
+      "active_neurons": 15,
+      "raw": 0.823265289448595,
+      "scaled": 0.8312133759373523
+    },
+    {
+      "step": 80,
+      "layer": 1,
+      "active_neurons": 20,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 80,
+      "layer": 2,
+      "active_neurons": 17,
+      "raw": 0.9736920376122916,
+      "scaled": 0.9757495005517696
+    },
+    {
+      "step": 80,
+      "layer": 3,
+      "active_neurons": 14,
+      "raw": 0.8483168403920746,
+      "scaled": 0.7725833033176784
+    },
+    {
+      "step": 80,
+      "layer": 4,
+      "active_neurons": 16,
+      "raw": 0.8484245300922478,
+      "scaled": 0.8463803082881772
+    },
+    {
+      "step": 80,
+      "layer": 5,
+      "active_neurons": 14,
+      "raw": 0.7430528072102889,
+      "scaled": 0.73337795684268
+    },
+    {
+      "step": 80,
+      "layer": 6,
+      "active_neurons": 12,
+      "raw": 0.6840209017059555,
+      "scaled": 0.7931438860731597
+    },
+    {
+      "step": 80,
+      "layer": 7,
+      "active_neurons": 13,
+      "raw": 0.8657436529769027,
+      "scaled": 0.8678659035833473
+    },
+    {
+      "step": 80,
+      "layer": 8,
+      "active_neurons": 14,
+      "raw": 0.6388327732185504,
+      "scaled": 0.6645692643596421
+    },
+    {
+      "step": 120,
+      "layer": 1,
+      "active_neurons": 18,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 120,
+      "layer": 2,
+      "active_neurons": 20,
+      "raw": 0.9542240056556833,
+      "scaled": 0.96153106666646
+    },
+    {
+      "step": 120,
+      "layer": 3,
+      "active_neurons": 17,
+      "raw": 0.7316811808294764,
+      "scaled": 0.8916454736967419
+    },
+    {
+      "step": 120,
+      "layer": 4,
+      "active_neurons": 19,
+      "raw": 0.8504781885041668,
+      "scaled": 0.8095291912792515
+    },
+    {
+      "step": 120,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.623996307370235,
+      "scaled": 0.6782296908266922
+    },
+    {
+      "step": 120,
+      "layer": 6,
+      "active_neurons": 15,
+      "raw": 0.6140626258668748,
+      "scaled": 0.8105303599832878
+    },
+    {
+      "step": 120,
+      "layer": 7,
+      "active_neurons": 14,
+      "raw": 0.7940338969882691,
+      "scaled": 0.778484178337937
+    },
+    {
+      "step": 120,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.7855951957397566,
+      "scaled": 0.7548862364148942
+    },
+    {
+      "step": 160,
+      "layer": 1,
+      "active_neurons": 20,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 160,
+      "layer": 2,
+      "active_neurons": 22,
+      "raw": 0.9502145205550441,
+      "scaled": 0.9448294737943944
+    },
+    {
+      "step": 160,
+      "layer": 3,
+      "active_neurons": 17,
+      "raw": 0.7612602870398136,
+      "scaled": 0.7617389866273137
+    },
+    {
+      "step": 160,
+      "layer": 4,
+      "active_neurons": 19,
+      "raw": 0.8108968345546324,
+      "scaled": 0.7805852217089423
+    },
+    {
+      "step": 160,
+      "layer": 5,
+      "active_neurons": 14,
+      "raw": 0.7423316210124757,
+      "scaled": 0.7161106356103843
+    },
+    {
+      "step": 160,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.6622954667460909,
+      "scaled": 0.7333284540656898
+    },
+    {
+      "step": 160,
+      "layer": 7,
+      "active_neurons": 12,
+      "raw": 0.7828792299528659,
+      "scaled": 0.7415719831575253
+    },
+    {
+      "step": 160,
+      "layer": 8,
+      "active_neurons": 14,
+      "raw": 0.7698936954684015,
+      "scaled": 0.8233868244430284
+    },
+    {
+      "step": 200,
+      "layer": 1,
+      "active_neurons": 14,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 200,
+      "layer": 2,
+      "active_neurons": 16,
+      "raw": 0.9618137636665969,
+      "scaled": 0.9669530342569066
+    },
+    {
+      "step": 200,
+      "layer": 3,
+      "active_neurons": 17,
+      "raw": 0.5924946177821325,
+      "scaled": 0.5223304509098338
+    },
+    {
+      "step": 200,
+      "layer": 4,
+      "active_neurons": 16,
+      "raw": 0.7109749351160862,
+      "scaled": 0.7112869703076291
+    },
+    {
+      "step": 200,
+      "layer": 5,
+      "active_neurons": 8,
+      "raw": 0.796482091449621,
+      "scaled": 0.8253678529973841
+    },
+    {
+      "step": 200,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.8662752810243607,
+      "scaled": 0.8597686365166938
+    },
+    {
+      "step": 200,
+      "layer": 7,
+      "active_neurons": 14,
+      "raw": 0.7854547149508562,
+      "scaled": 0.7760353472304384
+    },
+    {
+      "step": 200,
+      "layer": 8,
+      "active_neurons": 16,
+      "raw": 0.8404398040067101,
+      "scaled": 0.7896808616449842
+    },
+    {
+      "step": 240,
+      "layer": 1,
+      "active_neurons": 15,
+      "raw": 0.9999999999999998,
+      "scaled": 0.9999999999999999
+    },
+    {
+      "step": 240,
+      "layer": 2,
+      "active_neurons": 17,
+      "raw": 0.9315134417417809,
+      "scaled": 0.9451777736423618
+    },
+    {
+      "step": 240,
+      "layer": 3,
+      "active_neurons": 18,
+      "raw": 0.6966331678424443,
+      "scaled": 0.7289164187205358
+    },
+    {
+      "step": 240,
+      "layer": 4,
+      "active_neurons": 17,
+      "raw": 0.7328770767338826,
+      "scaled": 0.7209273080663008
+    },
+    {
+      "step": 240,
+      "layer": 5,
+      "active_neurons": 10,
+      "raw": 0.6485343112435153,
+      "scaled": 0.6062753262805107
+    },
+    {
+      "step": 240,
+      "layer": 6,
+      "active_neurons": 14,
+      "raw": 0.6692501368778361,
+      "scaled": 0.6851444498700696
+    },
+    {
+      "step": 240,
+      "layer": 7,
+      "active_neurons": 16,
+      "raw": 0.7487835271211383,
+      "scaled": 0.7285613285179074
+    },
+    {
+      "step": 240,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.8239362154891667,
+      "scaled": 0.8866456064718881
+    },
+    {
+      "step": 280,
+      "layer": 1,
+      "active_neurons": 19,
+      "raw": 1.0,
+      "scaled": 0.9999999999999998
+    },
+    {
+      "step": 280,
+      "layer": 2,
+      "active_neurons": 22,
+      "raw": 0.9368629531707603,
+      "scaled": 0.9298554362805865
+    },
+    {
+      "step": 280,
+      "layer": 3,
+      "active_neurons": 16,
+      "raw": 0.826418450763613,
+      "scaled": 0.8410483359648807
+    },
+    {
+      "step": 280,
+      "layer": 4,
+      "active_neurons": 19,
+      "raw": 0.846711296775159,
+      "scaled": 0.8444426664381627
+    },
+    {
+      "step": 280,
+      "layer": 5,
+      "active_neurons": 14,
+      "raw": 0.7538060055809591,
+      "scaled": 0.7508255918756962
+    },
+    {
+      "step": 280,
+      "layer": 6,
+      "active_neurons": 14,
+      "raw": 0.6549149390103897,
+      "scaled": 0.6720141311015669
+    },
+    {
+      "step": 280,
+      "layer": 7,
+      "active_neurons": 14,
+      "raw": 0.7556781386054306,
+      "scaled": 0.7034240091175428
+    },
+    {
+      "step": 280,
+      "layer": 8,
+      "active_neurons": 11,
+      "raw": 0.8344510040284201,
+      "scaled": 0.9064096056298631
+    },
+    {
+      "step": 320,
+      "layer": 1,
+      "active_neurons": 15,
+      "raw": 1.0,
+      "scaled": 0.9999999999999999
+    },
+    {
+      "step": 320,
+      "layer": 2,
+      "active_neurons": 17,
+      "raw": 0.9261467238087021,
+      "scaled": 0.9393719809575745
+    },
+    {
+      "step": 320,
+      "layer": 3,
+      "active_neurons": 18,
+      "raw": 0.7004535894355624,
+      "scaled": 0.7263991344475532
+    },
+    {
+      "step": 320,
+      "layer": 4,
+      "active_neurons": 16,
+      "raw": 0.7488031934507459,
+      "scaled": 0.7385371384644709
+    },
+    {
+      "step": 320,
+      "layer": 5,
+      "active_neurons": 10,
+      "raw": 0.6756276553168755,
+      "scaled": 0.6632136489710079
+    },
+    {
+      "step": 320,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.6747620257377774,
+      "scaled": 0.7256559759634371
+    },
+    {
+      "step": 320,
+      "layer": 7,
+      "active_neurons": 16,
+      "raw": 0.7243847109658915,
+      "scaled": 0.7367279469940637
+    },
+    {
+      "step": 320,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.7909900564719111,
+      "scaled": 0.8587958303066165
+    },
+    {
+      "step": 360,
+      "layer": 1,
+      "active_neurons": 13,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 360,
+      "layer": 2,
+      "active_neurons": 12,
+      "raw": 0.9746955929549084,
+      "scaled": 0.9877211933263825
+    },
+    {
+      "step": 360,
+      "layer": 3,
+      "active_neurons": 14,
+      "raw": 0.7608444574931298,
+      "scaled": 0.7669149061242589
+    },
+    {
+      "step": 360,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.7778193701595586,
+      "scaled": 0.813452750554737
+    },
+    {
+      "step": 360,
+      "layer": 5,
+      "active_neurons": 17,
+      "raw": 0.7929309097332462,
+      "scaled": 0.8366303473652305
+    },
+    {
+      "step": 360,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.7026352219734604,
+      "scaled": 0.6612945081144512
+    },
+    {
+      "step": 360,
+      "layer": 7,
+      "active_neurons": 14,
+      "raw": 0.7613710712944605,
+      "scaled": 0.7017776114680656
+    },
+    {
+      "step": 360,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.5188710903723985,
+      "scaled": 0.741468989635098
+    },
+    {
+      "step": 400,
+      "layer": 1,
+      "active_neurons": 15,
+      "raw": 0.9999999999999999,
+      "scaled": 0.9999999999999998
+    },
+    {
+      "step": 400,
+      "layer": 2,
+      "active_neurons": 19,
+      "raw": 0.8927223764321685,
+      "scaled": 0.9193436788253009
+    },
+    {
+      "step": 400,
+      "layer": 3,
+      "active_neurons": 15,
+      "raw": 0.8252562550177123,
+      "scaled": 0.8891482320194097
+    },
+    {
+      "step": 400,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.4993580952059071,
+      "scaled": 0.4453543775467464
+    },
+    {
+      "step": 400,
+      "layer": 5,
+      "active_neurons": 12,
+      "raw": 0.8834004994223134,
+      "scaled": 0.9234458799762796
+    },
+    {
+      "step": 400,
+      "layer": 6,
+      "active_neurons": 12,
+      "raw": 0.9179414824562806,
+      "scaled": 0.91157834649656
+    },
+    {
+      "step": 400,
+      "layer": 7,
+      "active_neurons": 14,
+      "raw": 0.8352527320227836,
+      "scaled": 0.8452309385714604
+    },
+    {
+      "step": 400,
+      "layer": 8,
+      "active_neurons": 15,
+      "raw": 0.7026637522285281,
+      "scaled": 0.7225596985017482
+    },
+    {
+      "step": 440,
+      "layer": 1,
+      "active_neurons": 14,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 440,
+      "layer": 2,
+      "active_neurons": 19,
+      "raw": 0.8735338461585097,
+      "scaled": 0.8996223472322413
+    },
+    {
+      "step": 440,
+      "layer": 3,
+      "active_neurons": 13,
+      "raw": 0.883459198488182,
+      "scaled": 0.918693261731275
+    },
+    {
+      "step": 440,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.8340782398366386,
+      "scaled": 0.84980137047477
+    },
+    {
+      "step": 440,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.8008630978790638,
+      "scaled": 0.8160708259589798
+    },
+    {
+      "step": 440,
+      "layer": 6,
+      "active_neurons": 12,
+      "raw": 0.8252212997980197,
+      "scaled": 0.9275794411202656
+    },
+    {
+      "step": 440,
+      "layer": 7,
+      "active_neurons": 13,
+      "raw": 0.8217668059639843,
+      "scaled": 0.8823343227974093
+    },
+    {
+      "step": 440,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.6639640686886924,
+      "scaled": 0.7948802872173014
+    },
+    {
+      "step": 480,
+      "layer": 1,
+      "active_neurons": 19,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 480,
+      "layer": 2,
+      "active_neurons": 23,
+      "raw": 0.9256100890673253,
+      "scaled": 0.9375461729669323
+    },
+    {
+      "step": 480,
+      "layer": 3,
+      "active_neurons": 16,
+      "raw": 0.8622651485398295,
+      "scaled": 0.8515626059982505
+    },
+    {
+      "step": 480,
+      "layer": 4,
+      "active_neurons": 19,
+      "raw": 0.7965891032220819,
+      "scaled": 0.838080400891256
+    },
+    {
+      "step": 480,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.8100161689734835,
+      "scaled": 0.7792640551109131
+    },
+    {
+      "step": 480,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.8158410712990332,
+      "scaled": 0.8710861929071162
+    },
+    {
+      "step": 480,
+      "layer": 7,
+      "active_neurons": 16,
+      "raw": 0.6609332369784774,
+      "scaled": 0.6963307526226383
+    },
+    {
+      "step": 480,
+      "layer": 8,
+      "active_neurons": 12,
+      "raw": 0.7666917577917672,
+      "scaled": 0.7498849862059559
+    },
+    {
+      "step": 520,
+      "layer": 1,
+      "active_neurons": 15,
+      "raw": 0.9999999999999999,
+      "scaled": 1.0
+    },
+    {
+      "step": 520,
+      "layer": 2,
+      "active_neurons": 12,
+      "raw": 0.9757500454334384,
+      "scaled": 0.9751467537283092
+    },
+    {
+      "step": 520,
+      "layer": 3,
+      "active_neurons": 14,
+      "raw": 0.7524250897440948,
+      "scaled": 0.7630798729041071
+    },
+    {
+      "step": 520,
+      "layer": 4,
+      "active_neurons": 17,
+      "raw": 0.7358659113274353,
+      "scaled": 0.7729244834940935
+    },
+    {
+      "step": 520,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.8305399642360569,
+      "scaled": 0.7985226892137108
+    },
+    {
+      "step": 520,
+      "layer": 6,
+      "active_neurons": 16,
+      "raw": 0.8084588492276047,
+      "scaled": 0.8096948329840551
+    },
+    {
+      "step": 520,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.6392162080066701,
+      "scaled": 0.7028597564751172
+    },
+    {
+      "step": 520,
+      "layer": 8,
+      "active_neurons": 12,
+      "raw": 0.7841219318394586,
+      "scaled": 0.8270177862571487
+    },
+    {
+      "step": 560,
+      "layer": 1,
+      "active_neurons": 16,
+      "raw": 0.9999999999999999,
+      "scaled": 1.0
+    },
+    {
+      "step": 560,
+      "layer": 2,
+      "active_neurons": 23,
+      "raw": 0.9091752400802923,
+      "scaled": 0.9177022791586009
+    },
+    {
+      "step": 560,
+      "layer": 3,
+      "active_neurons": 14,
+      "raw": 0.6196365356797597,
+      "scaled": 0.6091988427513944
+    },
+    {
+      "step": 560,
+      "layer": 4,
+      "active_neurons": 17,
+      "raw": 0.8198744748142494,
+      "scaled": 0.846436310442649
+    },
+    {
+      "step": 560,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.8459252578020396,
+      "scaled": 0.8818260996997135
+    },
+    {
+      "step": 560,
+      "layer": 6,
+      "active_neurons": 14,
+      "raw": 0.645436293133204,
+      "scaled": 0.7550133567203526
+    },
+    {
+      "step": 560,
+      "layer": 7,
+      "active_neurons": 17,
+      "raw": 0.6481845916246924,
+      "scaled": 0.6878888973921018
+    },
+    {
+      "step": 560,
+      "layer": 8,
+      "active_neurons": 12,
+      "raw": 0.6532128757370225,
+      "scaled": 0.7189980849125369
+    },
+    {
+      "step": 600,
+      "layer": 1,
+      "active_neurons": 14,
+      "raw": 0.9999999999999998,
+      "scaled": 0.9999999999999999
+    },
+    {
+      "step": 600,
+      "layer": 2,
+      "active_neurons": 16,
+      "raw": 0.9468300041516228,
+      "scaled": 0.9570265425156822
+    },
+    {
+      "step": 600,
+      "layer": 3,
+      "active_neurons": 18,
+      "raw": 0.5967786142063517,
+      "scaled": 0.6063387193185745
+    },
+    {
+      "step": 600,
+      "layer": 4,
+      "active_neurons": 17,
+      "raw": 0.6936181629993683,
+      "scaled": 0.7188277685218543
+    },
+    {
+      "step": 600,
+      "layer": 5,
+      "active_neurons": 9,
+      "raw": 0.8377356289275117,
+      "scaled": 0.8251162799074454
+    },
+    {
+      "step": 600,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.91576097991672,
+      "scaled": 0.8917852280837956
+    },
+    {
+      "step": 600,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.8004069333523846,
+      "scaled": 0.8017667709085949
+    },
+    {
+      "step": 600,
+      "layer": 8,
+      "active_neurons": 16,
+      "raw": 0.8814271507114091,
+      "scaled": 0.8298272884806615
+    },
+    {
+      "step": 640,
+      "layer": 1,
+      "active_neurons": 19,
+      "raw": 0.9999999999999998,
+      "scaled": 1.0
+    },
+    {
+      "step": 640,
+      "layer": 2,
+      "active_neurons": 23,
+      "raw": 0.9032002662301534,
+      "scaled": 0.9316009749780864
+    },
+    {
+      "step": 640,
+      "layer": 3,
+      "active_neurons": 16,
+      "raw": 0.8276162508935017,
+      "scaled": 0.8715736346806708
+    },
+    {
+      "step": 640,
+      "layer": 4,
+      "active_neurons": 20,
+      "raw": 0.78440752296598,
+      "scaled": 0.7562792014030353
+    },
+    {
+      "step": 640,
+      "layer": 5,
+      "active_neurons": 16,
+      "raw": 0.7893373587979767,
+      "scaled": 0.7398136857398322
+    },
+    {
+      "step": 640,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.7269583018320489,
+      "scaled": 0.8158579377692075
+    },
+    {
+      "step": 640,
+      "layer": 7,
+      "active_neurons": 12,
+      "raw": 0.7223802131728608,
+      "scaled": 0.7399905814063473
+    },
+    {
+      "step": 640,
+      "layer": 8,
+      "active_neurons": 14,
+      "raw": 0.7433067732054943,
+      "scaled": 0.7503102148697307
+    },
+    {
+      "step": 680,
+      "layer": 1,
+      "active_neurons": 15,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 680,
+      "layer": 2,
+      "active_neurons": 18,
+      "raw": 0.9651852307217712,
+      "scaled": 0.9670692823130276
+    },
+    {
+      "step": 680,
+      "layer": 3,
+      "active_neurons": 17,
+      "raw": 0.7871847185969204,
+      "scaled": 0.8951112495189836
+    },
+    {
+      "step": 680,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.750717021093674,
+      "scaled": 0.7407664262907181
+    },
+    {
+      "step": 680,
+      "layer": 5,
+      "active_neurons": 10,
+      "raw": 0.6153375139175516,
+      "scaled": 0.5387986240858041
+    },
+    {
+      "step": 680,
+      "layer": 6,
+      "active_neurons": 15,
+      "raw": 0.5704440498725888,
+      "scaled": 0.6866334434379847
+    },
+    {
+      "step": 680,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.8980040696942215,
+      "scaled": 0.8715161848128563
+    },
+    {
+      "step": 680,
+      "layer": 8,
+      "active_neurons": 14,
+      "raw": 0.9187689050088655,
+      "scaled": 0.8887297823686688
+    },
+    {
+      "step": 720,
+      "layer": 1,
+      "active_neurons": 16,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 720,
+      "layer": 2,
+      "active_neurons": 21,
+      "raw": 0.9318348212289552,
+      "scaled": 0.9361153712603439
+    },
+    {
+      "step": 720,
+      "layer": 3,
+      "active_neurons": 18,
+      "raw": 0.7082345247726531,
+      "scaled": 0.7136383221009418
+    },
+    {
+      "step": 720,
+      "layer": 4,
+      "active_neurons": 15,
+      "raw": 0.854461726564629,
+      "scaled": 0.8348588480949096
+    },
+    {
+      "step": 720,
+      "layer": 5,
+      "active_neurons": 10,
+      "raw": 0.8019372618886434,
+      "scaled": 0.8134295237068073
+    },
+    {
+      "step": 720,
+      "layer": 6,
+      "active_neurons": 14,
+      "raw": 0.8335474441637876,
+      "scaled": 0.87688254831552
+    },
+    {
+      "step": 720,
+      "layer": 7,
+      "active_neurons": 16,
+      "raw": 0.7418735320370224,
+      "scaled": 0.7725756155580022
+    },
+    {
+      "step": 720,
+      "layer": 8,
+      "active_neurons": 14,
+      "raw": 0.6725980269698534,
+      "scaled": 0.7554975239421415
+    },
+    {
+      "step": 760,
+      "layer": 1,
+      "active_neurons": 21,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 760,
+      "layer": 2,
+      "active_neurons": 21,
+      "raw": 0.8896766594542244,
+      "scaled": 0.9104215806720751
+    },
+    {
+      "step": 760,
+      "layer": 3,
+      "active_neurons": 14,
+      "raw": 0.8026702747060341,
+      "scaled": 0.768889540975322
+    },
+    {
+      "step": 760,
+      "layer": 4,
+      "active_neurons": 19,
+      "raw": 0.76677482602664,
+      "scaled": 0.7630251622028182
+    },
+    {
+      "step": 760,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.7898683293009898,
+      "scaled": 0.7870357659365682
+    },
+    {
+      "step": 760,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.8465896546322937,
+      "scaled": 0.8665950380676093
+    },
+    {
+      "step": 760,
+      "layer": 7,
+      "active_neurons": 13,
+      "raw": 0.8327369369445526,
+      "scaled": 0.8397801956381998
+    },
+    {
+      "step": 760,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.7820795074746477,
+      "scaled": 0.7595136897533589
+    },
+    {
+      "step": 800,
+      "layer": 1,
+      "active_neurons": 15,
+      "raw": 1.0,
+      "scaled": 0.9999999999999998
+    },
+    {
+      "step": 800,
+      "layer": 2,
+      "active_neurons": 12,
+      "raw": 0.9739105787968451,
+      "scaled": 0.9790083897304231
+    },
+    {
+      "step": 800,
+      "layer": 3,
+      "active_neurons": 14,
+      "raw": 0.802048621397258,
+      "scaled": 0.7819163063953213
+    },
+    {
+      "step": 800,
+      "layer": 4,
+      "active_neurons": 17,
+      "raw": 0.7335827248957901,
+      "scaled": 0.8214152283341298
+    },
+    {
+      "step": 800,
+      "layer": 5,
+      "active_neurons": 17,
+      "raw": 0.7052590983500524,
+      "scaled": 0.6891150290383763
+    },
+    {
+      "step": 800,
+      "layer": 6,
+      "active_neurons": 16,
+      "raw": 0.685879442451804,
+      "scaled": 0.7431188312722852
+    },
+    {
+      "step": 800,
+      "layer": 7,
+      "active_neurons": 14,
+      "raw": 0.5921858430318003,
+      "scaled": 0.7115410456489818
+    },
+    {
+      "step": 800,
+      "layer": 8,
+      "active_neurons": 12,
+      "raw": 0.39531305078829126,
+      "scaled": 0.43045121622209154
+    },
+    {
+      "step": 840,
+      "layer": 1,
+      "active_neurons": 14,
+      "raw": 1.0,
+      "scaled": 0.9999999999999999
+    },
+    {
+      "step": 840,
+      "layer": 2,
+      "active_neurons": 9,
+      "raw": 0.955844587558063,
+      "scaled": 0.9633704065378733
+    },
+    {
+      "step": 840,
+      "layer": 3,
+      "active_neurons": 13,
+      "raw": 0.6984633845130352,
+      "scaled": 0.6698258187632653
+    },
+    {
+      "step": 840,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.7355503442820353,
+      "scaled": 0.6952020357175571
+    },
+    {
+      "step": 840,
+      "layer": 5,
+      "active_neurons": 16,
+      "raw": 0.6272141787616217,
+      "scaled": 0.5394610811106337
+    },
+    {
+      "step": 840,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.7682995474165021,
+      "scaled": 0.820205402244924
+    },
+    {
+      "step": 840,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.713730661480568,
+      "scaled": 0.7356982666522375
+    },
+    {
+      "step": 840,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.5597997401369932,
+      "scaled": 0.4687281495501125
+    },
+    {
+      "step": 880,
+      "layer": 1,
+      "active_neurons": 17,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 880,
+      "layer": 2,
+      "active_neurons": 19,
+      "raw": 0.8690256108256843,
+      "scaled": 0.8884794099629948
+    },
+    {
+      "step": 880,
+      "layer": 3,
+      "active_neurons": 17,
+      "raw": 0.8552240716121581,
+      "scaled": 0.8319989077452439
+    },
+    {
+      "step": 880,
+      "layer": 4,
+      "active_neurons": 15,
+      "raw": 0.7310112456039851,
+      "scaled": 0.6847036135538561
+    },
+    {
+      "step": 880,
+      "layer": 5,
+      "active_neurons": 16,
+      "raw": 0.5497139491010821,
+      "scaled": 0.5158166561461143
+    },
+    {
+      "step": 880,
+      "layer": 6,
+      "active_neurons": 12,
+      "raw": 0.6642836265989922,
+      "scaled": 0.7612572557288703
+    },
+    {
+      "step": 880,
+      "layer": 7,
+      "active_neurons": 12,
+      "raw": 0.694070847562024,
+      "scaled": 0.7256911781258792
+    },
+    {
+      "step": 880,
+      "layer": 8,
+      "active_neurons": 14,
+      "raw": 0.7790061635344445,
+      "scaled": 0.8635636658191592
+    },
+    {
+      "step": 920,
+      "layer": 1,
+      "active_neurons": 13,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 920,
+      "layer": 2,
+      "active_neurons": 11,
+      "raw": 0.9563240539082031,
+      "scaled": 0.974109583061726
+    },
+    {
+      "step": 920,
+      "layer": 3,
+      "active_neurons": 13,
+      "raw": 0.756387989808985,
+      "scaled": 0.743690223897353
+    },
+    {
+      "step": 920,
+      "layer": 4,
+      "active_neurons": 16,
+      "raw": 0.6673992085987109,
+      "scaled": 0.6948990673444986
+    },
+    {
+      "step": 920,
+      "layer": 5,
+      "active_neurons": 15,
+      "raw": 0.7610964706291704,
+      "scaled": 0.7400331169656084
+    },
+    {
+      "step": 920,
+      "layer": 6,
+      "active_neurons": 14,
+      "raw": 0.782079074563297,
+      "scaled": 0.8183459952663977
+    },
+    {
+      "step": 920,
+      "layer": 7,
+      "active_neurons": 13,
+      "raw": 0.8098446076511726,
+      "scaled": 0.8291157133290745
+    },
+    {
+      "step": 920,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.8018688816922266,
+      "scaled": 0.8548840975935529
+    },
+    {
+      "step": 960,
+      "layer": 1,
+      "active_neurons": 14,
+      "raw": 1.0,
+      "scaled": 0.9999999999999999
+    },
+    {
+      "step": 960,
+      "layer": 2,
+      "active_neurons": 18,
+      "raw": 0.919777973022535,
+      "scaled": 0.9275223627060347
+    },
+    {
+      "step": 960,
+      "layer": 3,
+      "active_neurons": 18,
+      "raw": 0.7120933141056885,
+      "scaled": 0.7331527282653229
+    },
+    {
+      "step": 960,
+      "layer": 4,
+      "active_neurons": 20,
+      "raw": 0.7049173033884387,
+      "scaled": 0.7469835706238612
+    },
+    {
+      "step": 960,
+      "layer": 5,
+      "active_neurons": 11,
+      "raw": 0.8666668474163115,
+      "scaled": 0.8678781664660109
+    },
+    {
+      "step": 960,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.8628209680858786,
+      "scaled": 0.8633729025122198
+    },
+    {
+      "step": 960,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.7398298840581851,
+      "scaled": 0.7592198931682265
+    },
+    {
+      "step": 960,
+      "layer": 8,
+      "active_neurons": 16,
+      "raw": 0.8514068107269702,
+      "scaled": 0.7813765120117034
+    },
+    {
+      "step": 1000,
+      "layer": 1,
+      "active_neurons": 15,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1000,
+      "layer": 2,
+      "active_neurons": 17,
+      "raw": 0.9620247641561683,
+      "scaled": 0.9676192802960344
+    },
+    {
+      "step": 1000,
+      "layer": 3,
+      "active_neurons": 18,
+      "raw": 0.7465581164094638,
+      "scaled": 0.7855839965652813
+    },
+    {
+      "step": 1000,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.8359304157831582,
+      "scaled": 0.7542851928666493
+    },
+    {
+      "step": 1000,
+      "layer": 5,
+      "active_neurons": 10,
+      "raw": 0.758932786673649,
+      "scaled": 0.8079300092441102
+    },
+    {
+      "step": 1000,
+      "layer": 6,
+      "active_neurons": 15,
+      "raw": 0.7110853493597881,
+      "scaled": 0.7165808231615592
+    },
+    {
+      "step": 1000,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.8186099739972075,
+      "scaled": 0.8652038114456928
+    },
+    {
+      "step": 1000,
+      "layer": 8,
+      "active_neurons": 15,
+      "raw": 0.7112206303033611,
+      "scaled": 0.6577617432949032
+    },
+    {
+      "step": 1040,
+      "layer": 1,
+      "active_neurons": 14,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1040,
+      "layer": 2,
+      "active_neurons": 16,
+      "raw": 0.9413454131765338,
+      "scaled": 0.9493665072149525
+    },
+    {
+      "step": 1040,
+      "layer": 3,
+      "active_neurons": 18,
+      "raw": 0.5970894883832314,
+      "scaled": 0.5448749325769249
+    },
+    {
+      "step": 1040,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.7199734719464735,
+      "scaled": 0.7282876180561063
+    },
+    {
+      "step": 1040,
+      "layer": 5,
+      "active_neurons": 9,
+      "raw": 0.8387363624574877,
+      "scaled": 0.8544723440169856
+    },
+    {
+      "step": 1040,
+      "layer": 6,
+      "active_neurons": 12,
+      "raw": 0.8909446897263953,
+      "scaled": 0.9052884641640073
+    },
+    {
+      "step": 1040,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.7584986511595827,
+      "scaled": 0.76973868871551
+    },
+    {
+      "step": 1040,
+      "layer": 8,
+      "active_neurons": 16,
+      "raw": 0.7873135459118401,
+      "scaled": 0.7421493978334345
+    },
+    {
+      "step": 1080,
+      "layer": 1,
+      "active_neurons": 15,
+      "raw": 1.0,
+      "scaled": 0.9999999999999998
+    },
+    {
+      "step": 1080,
+      "layer": 2,
+      "active_neurons": 17,
+      "raw": 0.9733813343760295,
+      "scaled": 0.9749736659281045
+    },
+    {
+      "step": 1080,
+      "layer": 3,
+      "active_neurons": 18,
+      "raw": 0.7488294787192916,
+      "scaled": 0.7344280178688767
+    },
+    {
+      "step": 1080,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.7534125136448097,
+      "scaled": 0.8257997113040515
+    },
+    {
+      "step": 1080,
+      "layer": 5,
+      "active_neurons": 10,
+      "raw": 0.5592469912205056,
+      "scaled": 0.5023793233769897
+    },
+    {
+      "step": 1080,
+      "layer": 6,
+      "active_neurons": 15,
+      "raw": 0.6600220895086891,
+      "scaled": 0.666145018543226
+    },
+    {
+      "step": 1080,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.7447422891364068,
+      "scaled": 0.7515083187728582
+    },
+    {
+      "step": 1080,
+      "layer": 8,
+      "active_neurons": 15,
+      "raw": 0.7172138632146178,
+      "scaled": 0.7551496409229043
+    },
+    {
+      "step": 1120,
+      "layer": 1,
+      "active_neurons": 14,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1120,
+      "layer": 2,
+      "active_neurons": 16,
+      "raw": 0.9601516545886436,
+      "scaled": 0.9704312813819926
+    },
+    {
+      "step": 1120,
+      "layer": 3,
+      "active_neurons": 17,
+      "raw": 0.6868513682602374,
+      "scaled": 0.6619736938395708
+    },
+    {
+      "step": 1120,
+      "layer": 4,
+      "active_neurons": 20,
+      "raw": 0.6059848086657225,
+      "scaled": 0.6881789166146959
+    },
+    {
+      "step": 1120,
+      "layer": 5,
+      "active_neurons": 10,
+      "raw": 0.7922190547876028,
+      "scaled": 0.8251397828593967
+    },
+    {
+      "step": 1120,
+      "layer": 6,
+      "active_neurons": 14,
+      "raw": 0.8254996589412804,
+      "scaled": 0.8556183288860254
+    },
+    {
+      "step": 1120,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.737862835955172,
+      "scaled": 0.7436003918252218
+    },
+    {
+      "step": 1120,
+      "layer": 8,
+      "active_neurons": 16,
+      "raw": 0.7546989969072776,
+      "scaled": 0.7140913867826785
+    },
+    {
+      "step": 1160,
+      "layer": 1,
+      "active_neurons": 13,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1160,
+      "layer": 2,
+      "active_neurons": 11,
+      "raw": 0.9629316050910849,
+      "scaled": 0.9744747221680796
+    },
+    {
+      "step": 1160,
+      "layer": 3,
+      "active_neurons": 13,
+      "raw": 0.7472985351972385,
+      "scaled": 0.757873462712746
+    },
+    {
+      "step": 1160,
+      "layer": 4,
+      "active_neurons": 15,
+      "raw": 0.800503309012102,
+      "scaled": 0.7563771626943586
+    },
+    {
+      "step": 1160,
+      "layer": 5,
+      "active_neurons": 15,
+      "raw": 0.7707822643559483,
+      "scaled": 0.7815728743676803
+    },
+    {
+      "step": 1160,
+      "layer": 6,
+      "active_neurons": 14,
+      "raw": 0.7830768931708826,
+      "scaled": 0.8152077798558832
+    },
+    {
+      "step": 1160,
+      "layer": 7,
+      "active_neurons": 13,
+      "raw": 0.6462966033069067,
+      "scaled": 0.7037484254055874
+    },
+    {
+      "step": 1160,
+      "layer": 8,
+      "active_neurons": 14,
+      "raw": 0.7011313804267306,
+      "scaled": 0.7897294109118291
+    },
+    {
+      "step": 1200,
+      "layer": 1,
+      "active_neurons": 15,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1200,
+      "layer": 2,
+      "active_neurons": 17,
+      "raw": 0.9534992619277025,
+      "scaled": 0.9538737680179021
+    },
+    {
+      "step": 1200,
+      "layer": 3,
+      "active_neurons": 18,
+      "raw": 0.8410652874561603,
+      "scaled": 0.8631991807056437
+    },
+    {
+      "step": 1200,
+      "layer": 4,
+      "active_neurons": 16,
+      "raw": 0.8545969706518979,
+      "scaled": 0.8837441579389537
+    },
+    {
+      "step": 1200,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.7110565405661902,
+      "scaled": 0.6785001552695962
+    },
+    {
+      "step": 1200,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.7647579777162381,
+      "scaled": 0.7980194298480136
+    },
+    {
+      "step": 1200,
+      "layer": 7,
+      "active_neurons": 16,
+      "raw": 0.698360909138673,
+      "scaled": 0.7120850875380218
+    },
+    {
+      "step": 1200,
+      "layer": 8,
+      "active_neurons": 15,
+      "raw": 0.7701866188750661,
+      "scaled": 0.6998500939939108
+    },
+    {
+      "step": 1240,
+      "layer": 1,
+      "active_neurons": 19,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1240,
+      "layer": 2,
+      "active_neurons": 23,
+      "raw": 0.9200567200997115,
+      "scaled": 0.9338452743835928
+    },
+    {
+      "step": 1240,
+      "layer": 3,
+      "active_neurons": 16,
+      "raw": 0.8755615863952791,
+      "scaled": 0.9074220984475209
+    },
+    {
+      "step": 1240,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.7832825554980251,
+      "scaled": 0.8037987136783998
+    },
+    {
+      "step": 1240,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.8150648539677756,
+      "scaled": 0.81478839494024
+    },
+    {
+      "step": 1240,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.8168369851812315,
+      "scaled": 0.8664502717390422
+    },
+    {
+      "step": 1240,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.73586546712459,
+      "scaled": 0.7659700678920192
+    },
+    {
+      "step": 1240,
+      "layer": 8,
+      "active_neurons": 12,
+      "raw": 0.8437442856673694,
+      "scaled": 0.9237983414804525
+    },
+    {
+      "step": 1280,
+      "layer": 1,
+      "active_neurons": 14,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1280,
+      "layer": 2,
+      "active_neurons": 18,
+      "raw": 0.9644614524040955,
+      "scaled": 0.9608278087076415
+    },
+    {
+      "step": 1280,
+      "layer": 3,
+      "active_neurons": 17,
+      "raw": 0.8316484441873214,
+      "scaled": 0.8134308275153939
+    },
+    {
+      "step": 1280,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.7892710339962884,
+      "scaled": 0.8112884581081818
+    },
+    {
+      "step": 1280,
+      "layer": 5,
+      "active_neurons": 12,
+      "raw": 0.64842661959176,
+      "scaled": 0.6284048101187563
+    },
+    {
+      "step": 1280,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.842990624925037,
+      "scaled": 0.7777927685966963
+    },
+    {
+      "step": 1280,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.7854346768393157,
+      "scaled": 0.8120689874208601
+    },
+    {
+      "step": 1280,
+      "layer": 8,
+      "active_neurons": 15,
+      "raw": 0.7184078014297033,
+      "scaled": 0.6697382026902992
+    },
+    {
+      "step": 1320,
+      "layer": 1,
+      "active_neurons": 19,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1320,
+      "layer": 2,
+      "active_neurons": 23,
+      "raw": 0.9348432816453641,
+      "scaled": 0.9455196366715897
+    },
+    {
+      "step": 1320,
+      "layer": 3,
+      "active_neurons": 16,
+      "raw": 0.8774158359482387,
+      "scaled": 0.9054999348715357
+    },
+    {
+      "step": 1320,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.8006664532383305,
+      "scaled": 0.8157056601406694
+    },
+    {
+      "step": 1320,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.8417891888321007,
+      "scaled": 0.8376153034665619
+    },
+    {
+      "step": 1320,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.7782262130562397,
+      "scaled": 0.8394511130920888
+    },
+    {
+      "step": 1320,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.7029222571146765,
+      "scaled": 0.7386927634214638
+    },
+    {
+      "step": 1320,
+      "layer": 8,
+      "active_neurons": 12,
+      "raw": 0.8377490322494194,
+      "scaled": 0.8784720336118784
+    },
+    {
+      "step": 1360,
+      "layer": 1,
+      "active_neurons": 18,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1360,
+      "layer": 2,
+      "active_neurons": 16,
+      "raw": 0.9423829081050967,
+      "scaled": 0.9526338783353194
+    },
+    {
+      "step": 1360,
+      "layer": 3,
+      "active_neurons": 14,
+      "raw": 0.8984910039932174,
+      "scaled": 0.8936727791583516
+    },
+    {
+      "step": 1360,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.843916127319998,
+      "scaled": 0.8631622796193945
+    },
+    {
+      "step": 1360,
+      "layer": 5,
+      "active_neurons": 15,
+      "raw": 0.8136148307700662,
+      "scaled": 0.8378867579444511
+    },
+    {
+      "step": 1360,
+      "layer": 6,
+      "active_neurons": 11,
+      "raw": 0.8493570422299881,
+      "scaled": 0.8932862604104053
+    },
+    {
+      "step": 1360,
+      "layer": 7,
+      "active_neurons": 13,
+      "raw": 0.9073007583195907,
+      "scaled": 0.9155156230782021
+    },
+    {
+      "step": 1360,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.8203519638396688,
+      "scaled": 0.8302358050850374
+    },
+    {
+      "step": 1400,
+      "layer": 1,
+      "active_neurons": 21,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1400,
+      "layer": 2,
+      "active_neurons": 21,
+      "raw": 0.9565987879649251,
+      "scaled": 0.9579581203870069
+    },
+    {
+      "step": 1400,
+      "layer": 3,
+      "active_neurons": 14,
+      "raw": 0.8454652990472652,
+      "scaled": 0.8633407892513227
+    },
+    {
+      "step": 1400,
+      "layer": 4,
+      "active_neurons": 20,
+      "raw": 0.7121396794632843,
+      "scaled": 0.7057656652494328
+    },
+    {
+      "step": 1400,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.8470350828113337,
+      "scaled": 0.8321976066483384
+    },
+    {
+      "step": 1400,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.7592560212854171,
+      "scaled": 0.8235343731947196
+    },
+    {
+      "step": 1400,
+      "layer": 7,
+      "active_neurons": 13,
+      "raw": 0.7586741436434672,
+      "scaled": 0.7906898976218739
+    },
+    {
+      "step": 1400,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.832733540687599,
+      "scaled": 0.8281783769153565
+    },
+    {
+      "step": 1440,
+      "layer": 1,
+      "active_neurons": 19,
+      "raw": 1.0,
+      "scaled": 0.9999999999999998
+    },
+    {
+      "step": 1440,
+      "layer": 2,
+      "active_neurons": 14,
+      "raw": 0.9713327824347586,
+      "scaled": 0.9643431349208492
+    },
+    {
+      "step": 1440,
+      "layer": 3,
+      "active_neurons": 13,
+      "raw": 0.8242434472729876,
+      "scaled": 0.8509860498512205
+    },
+    {
+      "step": 1440,
+      "layer": 4,
+      "active_neurons": 16,
+      "raw": 0.7532095550433924,
+      "scaled": 0.7994592774261399
+    },
+    {
+      "step": 1440,
+      "layer": 5,
+      "active_neurons": 17,
+      "raw": 0.7270767741831725,
+      "scaled": 0.7989593696289733
+    },
+    {
+      "step": 1440,
+      "layer": 6,
+      "active_neurons": 11,
+      "raw": 0.7863941628310752,
+      "scaled": 0.869058455181877
+    },
+    {
+      "step": 1440,
+      "layer": 7,
+      "active_neurons": 12,
+      "raw": 0.7937523679751753,
+      "scaled": 0.8231002061656959
+    },
+    {
+      "step": 1440,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.866310997930307,
+      "scaled": 0.8154223521739401
+    },
+    {
+      "step": 1480,
+      "layer": 1,
+      "active_neurons": 19,
+      "raw": 0.9999999999999998,
+      "scaled": 0.9999999999999998
+    },
+    {
+      "step": 1480,
+      "layer": 2,
+      "active_neurons": 22,
+      "raw": 0.9508361483175302,
+      "scaled": 0.9562383552824817
+    },
+    {
+      "step": 1480,
+      "layer": 3,
+      "active_neurons": 15,
+      "raw": 0.9048555922422868,
+      "scaled": 0.9226861420009262
+    },
+    {
+      "step": 1480,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.7880524184468148,
+      "scaled": 0.8153250497596221
+    },
+    {
+      "step": 1480,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.811953459607014,
+      "scaled": 0.8181829404607249
+    },
+    {
+      "step": 1480,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.813067647500135,
+      "scaled": 0.8699647390378977
+    },
+    {
+      "step": 1480,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.7377045552612204,
+      "scaled": 0.7625216742351396
+    },
+    {
+      "step": 1480,
+      "layer": 8,
+      "active_neurons": 12,
+      "raw": 0.8474078761401778,
+      "scaled": 0.9210084750374699
+    },
+    {
+      "step": 1520,
+      "layer": 1,
+      "active_neurons": 17,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1520,
+      "layer": 2,
+      "active_neurons": 13,
+      "raw": 0.9620188605448131,
+      "scaled": 0.9558657229930585
+    },
+    {
+      "step": 1520,
+      "layer": 3,
+      "active_neurons": 14,
+      "raw": 0.8240414581651139,
+      "scaled": 0.7881559937639342
+    },
+    {
+      "step": 1520,
+      "layer": 4,
+      "active_neurons": 16,
+      "raw": 0.9004340583452421,
+      "scaled": 0.9095110424816457
+    },
+    {
+      "step": 1520,
+      "layer": 5,
+      "active_neurons": 17,
+      "raw": 0.7047514495607126,
+      "scaled": 0.67730398025252
+    },
+    {
+      "step": 1520,
+      "layer": 6,
+      "active_neurons": 11,
+      "raw": 0.8281631273577089,
+      "scaled": 0.8986296089437683
+    },
+    {
+      "step": 1520,
+      "layer": 7,
+      "active_neurons": 12,
+      "raw": 0.7576295416746783,
+      "scaled": 0.808392726904567
+    },
+    {
+      "step": 1520,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.7037216932265133,
+      "scaled": 0.7291530975367577
+    },
+    {
+      "step": 1560,
+      "layer": 1,
+      "active_neurons": 18,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1560,
+      "layer": 2,
+      "active_neurons": 19,
+      "raw": 0.9698463430852498,
+      "scaled": 0.9720733311930623
+    },
+    {
+      "step": 1560,
+      "layer": 3,
+      "active_neurons": 17,
+      "raw": 0.8472583822822589,
+      "scaled": 0.8452444490098282
+    },
+    {
+      "step": 1560,
+      "layer": 4,
+      "active_neurons": 18,
+      "raw": 0.7058533050690311,
+      "scaled": 0.6776148096591875
+    },
+    {
+      "step": 1560,
+      "layer": 5,
+      "active_neurons": 13,
+      "raw": 0.7397209670590397,
+      "scaled": 0.7481982488201671
+    },
+    {
+      "step": 1560,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.8579290407403983,
+      "scaled": 0.8975252146778986
+    },
+    {
+      "step": 1560,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.8043010536439014,
+      "scaled": 0.808726942763381
+    },
+    {
+      "step": 1560,
+      "layer": 8,
+      "active_neurons": 15,
+      "raw": 0.7358707697873061,
+      "scaled": 0.7395904799246162
+    },
+    {
+      "step": 1600,
+      "layer": 1,
+      "active_neurons": 16,
+      "raw": 0.9999999999999999,
+      "scaled": 1.0
+    },
+    {
+      "step": 1600,
+      "layer": 2,
+      "active_neurons": 18,
+      "raw": 0.9640502054454358,
+      "scaled": 0.9639646271616737
+    },
+    {
+      "step": 1600,
+      "layer": 3,
+      "active_neurons": 17,
+      "raw": 0.7840446271561431,
+      "scaled": 0.8316285373134987
+    },
+    {
+      "step": 1600,
+      "layer": 4,
+      "active_neurons": 19,
+      "raw": 0.8320873958615227,
+      "scaled": 0.8113728531163346
+    },
+    {
+      "step": 1600,
+      "layer": 5,
+      "active_neurons": 11,
+      "raw": 0.8237783456435521,
+      "scaled": 0.8327888398962503
+    },
+    {
+      "step": 1600,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.8704807295714468,
+      "scaled": 0.8904119207861184
+    },
+    {
+      "step": 1600,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.7869004789754551,
+      "scaled": 0.7887573903085786
+    },
+    {
+      "step": 1600,
+      "layer": 8,
+      "active_neurons": 15,
+      "raw": 0.7336380634941241,
+      "scaled": 0.6902982532345914
+    },
+    {
+      "step": 1640,
+      "layer": 1,
+      "active_neurons": 15,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1640,
+      "layer": 2,
+      "active_neurons": 22,
+      "raw": 0.9109034894557819,
+      "scaled": 0.9078323706145106
+    },
+    {
+      "step": 1640,
+      "layer": 3,
+      "active_neurons": 17,
+      "raw": 0.8451704733380418,
+      "scaled": 0.7949655123118807
+    },
+    {
+      "step": 1640,
+      "layer": 4,
+      "active_neurons": 15,
+      "raw": 0.8156560110909802,
+      "scaled": 0.8136988482052155
+    },
+    {
+      "step": 1640,
+      "layer": 5,
+      "active_neurons": 11,
+      "raw": 0.7962771061816771,
+      "scaled": 0.7805749188892601
+    },
+    {
+      "step": 1640,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.735231217877072,
+      "scaled": 0.8210561458180833
+    },
+    {
+      "step": 1640,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.694768684176688,
+      "scaled": 0.7336133060914982
+    },
+    {
+      "step": 1640,
+      "layer": 8,
+      "active_neurons": 15,
+      "raw": 0.7407120283911356,
+      "scaled": 0.836142372237913
+    },
+    {
+      "step": 1680,
+      "layer": 1,
+      "active_neurons": 18,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1680,
+      "layer": 2,
+      "active_neurons": 18,
+      "raw": 0.9759120509886854,
+      "scaled": 0.9821325384379193
+    },
+    {
+      "step": 1680,
+      "layer": 3,
+      "active_neurons": 18,
+      "raw": 0.8704780175341625,
+      "scaled": 0.901127816154641
+    },
+    {
+      "step": 1680,
+      "layer": 4,
+      "active_neurons": 19,
+      "raw": 0.8889620535636912,
+      "scaled": 0.8734170667197346
+    },
+    {
+      "step": 1680,
+      "layer": 5,
+      "active_neurons": 12,
+      "raw": 0.785780631935984,
+      "scaled": 0.6560768960915917
+    },
+    {
+      "step": 1680,
+      "layer": 6,
+      "active_neurons": 14,
+      "raw": 0.7868000796921628,
+      "scaled": 0.8245390041086569
+    },
+    {
+      "step": 1680,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.8611700160415167,
+      "scaled": 0.8978035893662715
+    },
+    {
+      "step": 1680,
+      "layer": 8,
+      "active_neurons": 15,
+      "raw": 0.8145023051260548,
+      "scaled": 0.7594736580318284
+    },
+    {
+      "step": 1720,
+      "layer": 1,
+      "active_neurons": 16,
+      "raw": 0.9999999999999998,
+      "scaled": 1.0
+    },
+    {
+      "step": 1720,
+      "layer": 2,
+      "active_neurons": 21,
+      "raw": 0.9378918934625754,
+      "scaled": 0.9384737111623616
+    },
+    {
+      "step": 1720,
+      "layer": 3,
+      "active_neurons": 17,
+      "raw": 0.7823565334121994,
+      "scaled": 0.7693007241973557
+    },
+    {
+      "step": 1720,
+      "layer": 4,
+      "active_neurons": 16,
+      "raw": 0.8829330845592179,
+      "scaled": 0.8761188753395281
+    },
+    {
+      "step": 1720,
+      "layer": 5,
+      "active_neurons": 10,
+      "raw": 0.7947314655094072,
+      "scaled": 0.7786976778685823
+    },
+    {
+      "step": 1720,
+      "layer": 6,
+      "active_neurons": 14,
+      "raw": 0.8136312905169918,
+      "scaled": 0.8445205056280876
+    },
+    {
+      "step": 1720,
+      "layer": 7,
+      "active_neurons": 16,
+      "raw": 0.7273856934100303,
+      "scaled": 0.7506462670572334
+    },
+    {
+      "step": 1720,
+      "layer": 8,
+      "active_neurons": 14,
+      "raw": 0.7217444021652569,
+      "scaled": 0.773909501788166
+    },
+    {
+      "step": 1760,
+      "layer": 1,
+      "active_neurons": 16,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1760,
+      "layer": 2,
+      "active_neurons": 23,
+      "raw": 0.9009310150911889,
+      "scaled": 0.9128940996714264
+    },
+    {
+      "step": 1760,
+      "layer": 3,
+      "active_neurons": 15,
+      "raw": 0.8736820770554099,
+      "scaled": 0.8797837233252588
+    },
+    {
+      "step": 1760,
+      "layer": 4,
+      "active_neurons": 17,
+      "raw": 0.8789882231020355,
+      "scaled": 0.8637246316536702
+    },
+    {
+      "step": 1760,
+      "layer": 5,
+      "active_neurons": 15,
+      "raw": 0.8254440354988247,
+      "scaled": 0.8378060650754537
+    },
+    {
+      "step": 1760,
+      "layer": 6,
+      "active_neurons": 14,
+      "raw": 0.8516066732871465,
+      "scaled": 0.8711951742362178
+    },
+    {
+      "step": 1760,
+      "layer": 7,
+      "active_neurons": 17,
+      "raw": 0.6349119941112396,
+      "scaled": 0.7054788124694832
+    },
+    {
+      "step": 1760,
+      "layer": 8,
+      "active_neurons": 12,
+      "raw": 0.6851599637771303,
+      "scaled": 0.6465087033315419
+    },
+    {
+      "step": 1800,
+      "layer": 1,
+      "active_neurons": 15,
+      "raw": 1.0,
+      "scaled": 0.9999999999999998
+    },
+    {
+      "step": 1800,
+      "layer": 2,
+      "active_neurons": 12,
+      "raw": 0.9483355074023453,
+      "scaled": 0.960496524654736
+    },
+    {
+      "step": 1800,
+      "layer": 3,
+      "active_neurons": 14,
+      "raw": 0.8162663914378311,
+      "scaled": 0.8212686316977384
+    },
+    {
+      "step": 1800,
+      "layer": 4,
+      "active_neurons": 16,
+      "raw": 0.7936766848783264,
+      "scaled": 0.8615400836998144
+    },
+    {
+      "step": 1800,
+      "layer": 5,
+      "active_neurons": 17,
+      "raw": 0.6712231774322835,
+      "scaled": 0.6068719231600618
+    },
+    {
+      "step": 1800,
+      "layer": 6,
+      "active_neurons": 16,
+      "raw": 0.7051091030047907,
+      "scaled": 0.7560098607521145
+    },
+    {
+      "step": 1800,
+      "layer": 7,
+      "active_neurons": 14,
+      "raw": 0.6063006669227671,
+      "scaled": 0.7391384782083762
+    },
+    {
+      "step": 1800,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.5521735584700519,
+      "scaled": 0.528199596084159
+    },
+    {
+      "step": 1840,
+      "layer": 1,
+      "active_neurons": 19,
+      "raw": 0.9999999999999999,
+      "scaled": 0.9999999999999998
+    },
+    {
+      "step": 1840,
+      "layer": 2,
+      "active_neurons": 14,
+      "raw": 0.9294726602132787,
+      "scaled": 0.9504199458120302
+    },
+    {
+      "step": 1840,
+      "layer": 3,
+      "active_neurons": 13,
+      "raw": 0.9063807484994244,
+      "scaled": 0.90128793992911
+    },
+    {
+      "step": 1840,
+      "layer": 4,
+      "active_neurons": 16,
+      "raw": 0.8130049416805082,
+      "scaled": 0.8808534187249394
+    },
+    {
+      "step": 1840,
+      "layer": 5,
+      "active_neurons": 17,
+      "raw": 0.6680126269973782,
+      "scaled": 0.728586574206171
+    },
+    {
+      "step": 1840,
+      "layer": 6,
+      "active_neurons": 11,
+      "raw": 0.8158072213267562,
+      "scaled": 0.8927150899068317
+    },
+    {
+      "step": 1840,
+      "layer": 7,
+      "active_neurons": 12,
+      "raw": 0.8018842293138827,
+      "scaled": 0.8117426832440049
+    },
+    {
+      "step": 1840,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.7254826184766794,
+      "scaled": 0.750238710219273
+    },
+    {
+      "step": 1880,
+      "layer": 1,
+      "active_neurons": 18,
+      "raw": 1.0,
+      "scaled": 1.0
+    },
+    {
+      "step": 1880,
+      "layer": 2,
+      "active_neurons": 19,
+      "raw": 0.9757265047109472,
+      "scaled": 0.9773445620612804
+    },
+    {
+      "step": 1880,
+      "layer": 3,
+      "active_neurons": 19,
+      "raw": 0.8552848302370822,
+      "scaled": 0.8713453784981885
+    },
+    {
+      "step": 1880,
+      "layer": 4,
+      "active_neurons": 19,
+      "raw": 0.8245125479866497,
+      "scaled": 0.8737963599676463
+    },
+    {
+      "step": 1880,
+      "layer": 5,
+      "active_neurons": 11,
+      "raw": 0.6568645523035269,
+      "scaled": 0.6875175762937668
+    },
+    {
+      "step": 1880,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.7671559233275478,
+      "scaled": 0.723312516940313
+    },
+    {
+      "step": 1880,
+      "layer": 7,
+      "active_neurons": 14,
+      "raw": 0.7794460668708135,
+      "scaled": 0.7942518336025992
+    },
+    {
+      "step": 1880,
+      "layer": 8,
+      "active_neurons": 15,
+      "raw": 0.8035551714776739,
+      "scaled": 0.7860432672275307
+    },
+    {
+      "step": 1920,
+      "layer": 1,
+      "active_neurons": 14,
+      "raw": 0.9999999999999998,
+      "scaled": 1.0
+    },
+    {
+      "step": 1920,
+      "layer": 2,
+      "active_neurons": 18,
+      "raw": 0.9147300015799362,
+      "scaled": 0.9280195604924835
+    },
+    {
+      "step": 1920,
+      "layer": 3,
+      "active_neurons": 18,
+      "raw": 0.6901379873735898,
+      "scaled": 0.7101394672840818
+    },
+    {
+      "step": 1920,
+      "layer": 4,
+      "active_neurons": 20,
+      "raw": 0.6689930736300267,
+      "scaled": 0.7280060731361611
+    },
+    {
+      "step": 1920,
+      "layer": 5,
+      "active_neurons": 11,
+      "raw": 0.8898399688692908,
+      "scaled": 0.8872069578692491
+    },
+    {
+      "step": 1920,
+      "layer": 6,
+      "active_neurons": 13,
+      "raw": 0.8253348513170933,
+      "scaled": 0.8513785734489886
+    },
+    {
+      "step": 1920,
+      "layer": 7,
+      "active_neurons": 15,
+      "raw": 0.7333397691212443,
+      "scaled": 0.7531323620099677
+    },
+    {
+      "step": 1920,
+      "layer": 8,
+      "active_neurons": 16,
+      "raw": 0.8570687552472973,
+      "scaled": 0.793336699509372
+    },
+    {
+      "step": 1960,
+      "layer": 1,
+      "active_neurons": 15,
+      "raw": 0.9999999999999998,
+      "scaled": 0.9999999999999997
+    },
+    {
+      "step": 1960,
+      "layer": 2,
+      "active_neurons": 12,
+      "raw": 0.9496440616795415,
+      "scaled": 0.9614040336396473
+    },
+    {
+      "step": 1960,
+      "layer": 3,
+      "active_neurons": 14,
+      "raw": 0.8144899053637265,
+      "scaled": 0.8186256860227897
+    },
+    {
+      "step": 1960,
+      "layer": 4,
+      "active_neurons": 16,
+      "raw": 0.7880149013182774,
+      "scaled": 0.8576517344178917
+    },
+    {
+      "step": 1960,
+      "layer": 5,
+      "active_neurons": 17,
+      "raw": 0.6697541895151875,
+      "scaled": 0.6070230455315007
+    },
+    {
+      "step": 1960,
+      "layer": 6,
+      "active_neurons": 16,
+      "raw": 0.702107099123634,
+      "scaled": 0.7550938815360165
+    },
+    {
+      "step": 1960,
+      "layer": 7,
+      "active_neurons": 14,
+      "raw": 0.6055988326930697,
+      "scaled": 0.7414718668882376
+    },
+    {
+      "step": 1960,
+      "layer": 8,
+      "active_neurons": 13,
+      "raw": 0.5552857557083534,
+      "scaled": 0.5320787045256976
+    },
+    {
+      "step": 1999,
+      "layer": 1,
+      "active_neurons": 14,
+      "raw": 1.0,
+      "scaled": 0.9999999999999997
+    },
+    {
+      "step": 1999,
+      "layer": 2,
+      "active_neurons": 17,
+      "raw": 0.956673817027948,
+      "scaled": 0.9662357476663875
+    },
+    {
+      "step": 1999,
+      "layer": 3,
+      "active_neurons": 17,
+      "raw": 0.7511816913273658,
+      "scaled": 0.7992886839314096
+    },
+    {
+      "step": 1999,
+      "layer": 4,
+      "active_neurons": 20,
+      "raw": 0.5986296717030307,
+      "scaled": 0.6952916291062251
+    },
+    {
+      "step": 1999,
+      "layer": 5,
+      "active_neurons": 10,
+      "raw": 0.7715555179692107,
+      "scaled": 0.7888380604288453
+    },
+    {
+      "step": 1999,
+      "layer": 6,
+      "active_neurons": 14,
+      "raw": 0.7836756937812444,
+      "scaled": 0.8384923590906243
+    },
+    {
+      "step": 1999,
+      "layer": 7,
+      "active_neurons": 14,
+      "raw": 0.7569186268954347,
+      "scaled": 0.7754583286948121
+    },
+    {
+      "step": 1999,
+      "layer": 8,
+      "active_neurons": 16,
+      "raw": 0.8496910444677948,
+      "scaled": 0.8152719479136119
+    }
+  ],
+  "pooled_history": {
+    "step": [
+      0,
+      40,
+      80,
+      120,
+      160,
+      200,
+      240,
+      280,
+      320,
+      360,
+      400,
+      440,
+      480,
+      520,
+      560,
+      600,
+      640,
+      680,
+      720,
+      760,
+      800,
+      840,
+      880,
+      920,
+      960,
+      1000,
+      1040,
+      1080,
+      1120,
+      1160,
+      1200,
+      1240,
+      1280,
+      1320,
+      1360,
+      1400,
+      1440,
+      1480,
+      1520,
+      1560,
+      1600,
+      1640,
+      1680,
+      1720,
+      1760,
+      1800,
+      1840,
+      1880,
+      1920,
+      1960,
+      1999
+    ],
+    "loss": [
+      0.5670651155792996,
+      0.23539633775606517,
+      0.20789543177482284,
+      0.21753830085326462,
+      0.12283983571771252,
+      0.06908952106491743,
+      0.05899922463527914,
+      0.03947223214051136,
+      0.030409245141226025,
+      0.022084986313405976,
+      0.016684176300547977,
+      0.018922649363997977,
+      0.010297802195416185,
+      0.009899578052302075,
+      0.006638957761223653,
+      0.006915754305188964,
+      0.006590801979639419,
+      0.0060652279941385175,
+      0.006057336391453182,
+      0.004554676760154738,
+      0.0042617618403196006,
+      0.004476401581910443,
+      0.003964452947916153,
+      0.0035775368425030995,
+      0.006128433221442703,
+      0.0032566341583191855,
+      0.0027955499746379208,
+      0.002642796178263663,
+      0.0025413158157500944,
+      0.0022352853310382446,
+      0.002735329854510899,
+      0.0019927345025602104,
+      0.0028704881754758136,
+      0.0018638872316562782,
+      0.0018599402740838618,
+      0.0020490969473554747,
+      0.001620632767125247,
+      0.0016910639412971125,
+      0.0016566254282103674,
+      0.0014952372809554058,
+      0.0017727158023357545,
+      0.0015843174072745936,
+      0.0014568011827972452,
+      0.0017159790973224902,
+      0.0016763567759413172,
+      0.001400001269499068,
+      0.001184548363442281,
+      0.001305295025049975,
+      0.0014316139191839548,
+      0.0017376091396765565,
+      0.0010313096774338902
+    ],
+    "corr_exact": [
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN
+    ],
+    "corr_kernel": [
+      0.9997272567046929,
+      0.9997256973762049,
+      0.9875773616550372,
+      0.9999989421761499,
+      0.9999989885265855,
+      0.9999986313184857,
+      0.9999995399956598,
+      0.9988279138241719,
+      0.9998380230545915,
+      0.9734084685741299,
+      0.9998936867391701,
+      0.9999999980218952,
+      0.9974984406062136,
+      0.9997374241709472,
+      0.9998569432299091,
+      0.9999999918465932,
+      0.9987639212424976,
+      0.9999978329522247,
+      0.9999995717962478,
+      0.9999167530391615,
+      0.9999998561285441,
+      0.9564323528982211,
+      0.9999978725726342,
+      0.9999999914329075,
+      0.9999993708949314,
+      0.9999999362238357,
+      0.9999997413995902,
+      0.9999999459378194,
+      0.9999999925875449,
+      0.9999999966853315,
+      0.9999999970535193,
+      0.9999998328111985,
+      0.9999999555917296,
+      0.999972580140888,
+      0.9999999827720202,
+      0.9974344936645878,
+      0.9999138305329313,
+      0.9999999884809602,
+      0.9999999994306671,
+      0.9999999997583044,
+      0.9999998712971128,
+      0.9997187486849812,
+      0.9992105150341593,
+      0.9999998759934374,
+      0.9999999925597084,
+      0.9999999735435828,
+      0.9999999954547201,
+      0.9984998388827657,
+      0.9999998751844849,
+      0.9999999869360646,
+      0.9999999633065821
+    ],
+    "corr_diagonal": [
+      0.7533652251978497,
+      0.7364626327469067,
+      0.7861951174935256,
+      0.7745270578857519,
+      0.7690278693996564,
+      0.8431710000336231,
+      0.7829426067834052,
+      0.775539709143667,
+      0.799117141326842,
+      0.7425655185722859,
+      0.7994419523716441,
+      0.8646440447247185,
+      0.7649853654279795,
+      0.796963883593163,
+      0.7368725848605049,
+      0.8515642223386009,
+      0.7771842432776569,
+      0.7906676619599387,
+      0.8041190728754661,
+      0.8000591043350094,
+      0.7157416255658317,
+      0.6497602026601201,
+      0.768129328703111,
+      0.819535735580058,
+      0.834729649363837,
+      0.7519224111694853,
+      0.8331415198611278,
+      0.766837725256104,
+      0.8157007739409888,
+      0.7845448682205031,
+      0.7833551887892642,
+      0.8217798325784141,
+      0.7119954540012737,
+      0.8257237868324889,
+      0.8169079375397466,
+      0.8266173677469552,
+      0.7906363939098391,
+      0.8268889596958887,
+      0.7695396684564006,
+      0.8057749380309016,
+      0.7853163849375987,
+      0.8582040388608578,
+      0.8060686880865264,
+      0.8074161968810606,
+      0.6882396641995913,
+      0.7407061512226372,
+      0.7871512163371714,
+      0.7601252356399228,
+      0.8363639091541002,
+      0.7419102744934559,
+      0.8357002129908997
+    ],
+    "corr_raw_gradient": [
+      0.662974588198792,
+      0.6302417898974597,
+      0.6774722940398052,
+      0.6696234157250536,
+      0.6582546173661455,
+      0.7688686655902782,
+      0.7060794728708203,
+      0.6670024189769689,
+      0.6861242987162504,
+      0.6711535479116931,
+      0.7513642545091331,
+      0.682523292172847,
+      0.6569675860742141,
+      0.6704280115607542,
+      0.6307225422729985,
+      0.7687232405785213,
+      0.6174339787610459,
+      0.6958400979500738,
+      0.6859930920046993,
+      0.7826662288448146,
+      0.6007723305646059,
+      0.5875293410917932,
+      0.6534909204426184,
+      0.696072659608641,
+      0.7289424193534074,
+      0.7074323285467912,
+      0.7391447101795493,
+      0.7218266442336596,
+      0.7319581268235267,
+      0.6480760486969084,
+      0.71585214484814,
+      0.6463044007862246,
+      0.6770925163187267,
+      0.6569176347716369,
+      0.6565457736893436,
+      0.668472026038902,
+      0.770201350464188,
+      0.6547092649584364,
+      0.6262239286000271,
+      0.7351646049652385,
+      0.7850764112908962,
+      0.6599469453734496,
+      0.7440905397081473,
+      0.698351256771341,
+      0.657160506001768,
+      0.6523506107101719,
+      0.7029172791011115,
+      0.6738218348594093,
+      0.7390395745807073,
+      0.6495459130343376,
+      0.739907211281815
+    ]
+  }
+}
