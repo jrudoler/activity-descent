@@ -13,12 +13,46 @@ the assay can detect. Keep measurement failures visible. A useful result can
 exclude a specific teaching signal, credit assignment rule, or strategy, even
 when several synaptic mechanisms remain compatible with the data.
 
+## Primary observable
+
+For the same cue before and after a learning step, measure each neuron's
+activity change. Across neurons, compute Pearson's correlation of that change
+with the negative derivative of the specified loss with respect to each neuron's
+pre-update activity. The size of this correlation under known weight updates
+and its measurability in a brain recording are the first two questions.
+
+The [original experiment](analysis/generate_main_figures/run.py) used known gradients.
+Recomputing its [archived width-32 depth sweep](output/layerwise-sweeps) gives raw correlations of 0.857,
+0.823 and 0.610 at two, three and eight hidden layers, respectively. These
+are means of ten seed-specific medians across updates, pooling active hidden
+units and the two outputs as in the manuscript. Within the last hidden layer
+alone the corresponding values are 0.950, 0.872 and 0.647. A separate
+[matched rule comparison](docs/INFERENCE_RESULTS.md) flagged 6/200 ordinary
+GD runs and 6/200 biased-feedback runs using the calibrated Pearson test in
+the primary condition. A positive correlation is a prediction to measure.
+Its specificity for a weight rule is a separate empirical question.
+
+The biological priority is to estimate this same correlation with an
+independently specified gradient for the recorded units. For example, with a
+fixed implemented linear decoder `y = D a` and squared task loss, the downhill
+direction across neurons is `Dᵀ(target − y)`. Assign signed error directions
+independently of recording noise and measure retained changes on matched,
+feedback-free presentations of the same cue. Use independent baseline
+measurements or controlled error offsets to avoid reusing baseline noise in
+both the gradient and the measured change. Compare real neuron–decoder
+pairings with shuffled pairings and reversed error directions. Report
+uncertainty across independent sessions and the repeatability of the response.
+This tests alignment with the defined task loss. The brain's own objective
+and the synaptic implementation remain additional hypotheses.
+
+## Supporting biological comparisons
+
 The [biological hypothesis notes](docs/BRAIN_HYPOTHESES.md) track tests against
 known learning rules, real recordings, and randomized behavioral data. The
 [optical credit study](docs/OPTICAL_CREDIT_RESULTS.md) measured whether a
 pretraining perturbation predicts which neurons change in a held-out mouse.
-The [transfer and recording-scale tests](docs/TRANSFER_GAIN_RESULTS.md) give
-an order for the leading experiment. First measure the retained response to
+The [transfer and recording-scale tests](docs/TRANSFER_GAIN_RESULTS.md) address
+two follow-up questions. Measure the retained response to
 two independently manipulated sources of the same displayed error on one
 cue with a fixed readout. Estimate its sign, magnitude, and persistence.
 Use those measurements to determine whether transfer between three cues can
