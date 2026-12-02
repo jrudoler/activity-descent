@@ -32,6 +32,13 @@ GD runs and 6/200 biased-feedback runs using the calibrated Pearson test in
 the primary condition. A positive correlation is a prediction to measure.
 Its specificity for a weight rule is a separate empirical question.
 
+The [Pearson diagnosis and fresh-network tests](docs/PEARSON_DIAGNOSIS.md)
+show that all 200 original GD networks aligned with the downhill gradient.
+Sparse activity explained most of the variation in their all-unit correlations.
+When two readouts imply distinct gradients, also compare both correlations on
+the same measured step. A six-degree cursor remapping provides such a test
+using two independently known readouts.
+
 The biological priority is to estimate this same correlation with an
 independently specified gradient for the recorded units. For example, with a
 fixed implemented linear decoder `y = D a` and squared task loss, the downhill
